@@ -1,6 +1,6 @@
-# AI Agent — boot.dev learning project
+# AI Agent
 
-A minimal AI coding agent built with Python and the Gemini API, as part of the [boot.dev](https://boot.dev) curriculum.
+A minimal AI coding agent built with Python and the Gemini API.
 
 The agent takes a natural language prompt, calls tools in a loop to gather context and take actions, then returns a final response — similar to how tools like Cursor or Devin work under the hood.
 
